@@ -1,0 +1,151 @@
+/* Reset بسيط */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* خلفية + تنسيق النص */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111;
+  color: #fff;
+}
+
+/* الصندوق اللي في النص */
+.container {
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 50px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.container p {
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.pexels.com/photos/943096/pexels-photo-943096.jpeg') no-repeat center center/cover;
+  color: #fff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container h1 {
+  font-size: 50px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.container p {
+  font-size: 18px;
+  opacity: 0.7;
+  animation: fadeIn 2.5s ease-in-out;
+}
+
+#countdown {
+  margin-top: 30px;
+  font-size: 22px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-weight: bold;
+}
+
+#countdown span {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  border-radius: 8px;
+  min-width: 60px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+  transition: 0.3s;
+}
+
+#countdown span:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+/* Email Subscription */
+.subscribe {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.subscribe input {
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.subscribe button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background: #ff4b2b;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe button:hover {
+  background: #ff416c;
+}
+
+/* Social Icons */
+.social {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social img {
+  width: 30px;
+  height: 30px;
+  transition: 0.3s;
+}
+
+.social img:hover {
+  transform: scale(1.2);
+}
+
+
+.social a {
+  color: #fff;
+  font-size: 28px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: #ff4b2b;
+  transform: scale(1.2);
+}
+
